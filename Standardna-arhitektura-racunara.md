@@ -1,7 +1,7 @@
 **1.**
  Računarski sistem je elektronski uredjaj koji se koristi za automatizaciju procesa
 prikupljanja, čuvanja, obrade i prenosa informacija pod kontrolom programa. Pod arhitekturom računara podrazumevamo opštu konfigraciju njegovih osnovnih komponenti, njihovih bitnih karakteristika i uzajamnih veza. 
-**Memorija** je predviñena za čuvanje podataka i naredbi programa koje se izvršavaju u
+**Memorija** je predvidjena za čuvanje podataka i naredbi programa koje se izvršavaju u
 procesoru.
 **Procesor** je najvažniji ureñaj računara koji dešifruje naredbe programa i zadaje akcije koje
 obezbeñuju njihovo izvršavanje, tako što iz memorije preuzima podatake koji se obrañuju,
