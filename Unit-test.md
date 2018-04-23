@@ -1,0 +1,14 @@
+# Unit test - za svaku atomsku jedinicu koda, što u zavisnosti od programske paradigme koja se koristi za implementaciju softvera može biti funkcija, procedura, metod i sl. se pravi test koji testira tu istu jedinicu. Unit testiranjem prolazi se svaki i najmanji deo sistema, pa upravo zbog toga ima važnu ulogu prilikom osiguravanja kvaliteta razvijenog softvera.
+
+
+**Unit test** i **test-driven razvoj** (TDD - test-driven development) imaju mnogo prednosti 
+1. Unit testiranje vam omogućava da pravite velike izmene u kodu veoma brzo. Znate da radi jer se izvršili testove, kada napravite promene koje ste morali da napravite, pokrenete ponovo test i proverite da li radi. Ovo štedi sate!
+2. TDD vam pomaže da shvatite kada možete da prestanete sa kodiranjem. Vaš test vam daje dokaz da ste odradili dovoljno za sad i da možete prestati sa "štelovanjem" i pređete na dalje poslove.
+3. Test i kod rade zajedno na postizanju boljeg koda. Vaš kod može biti loš. Vaš TEST može biti loš. Kroz TDD vi radite na poboljšanju i koda i testa. Često je test taj koji treba "srediti" ali je to opet dobar ishod.
+4. TDD pomaže u prevazilaženju zastoja u kodiranju. Kada smo suočeni sa velikim problemom koji nas može obeshrabriti pisanje testa će vam pomoći da se pomerite sa "mrtve tačke".
+5. Unit test vam pomaže da stvarno razumete dizajn koda na kome radite. Umesto pisanje koda  koji samo odrađuje neki posao, vi počinjete da koncipirate sva stanja u kojima se program može naći i koja stanja očekujete na izlazu.
+6. Unit test vam trenutno daje feedback, svi volimo osećaj kada vidimo ona zelena svetla kada završimo testiranje. To takođe veoma olakšava da nastavite tamo gde ste stali, ako ste prekinuti u radu, jer možete da vidite dokle ste stigli - prva crvena lampica pokazuje šta treba popraviti.
+7. Nasuprot popularnom verovanju da unit testovi podrazumevaju pisanje dublo više koda i sporije programiranje,mnogo je brže i efikasnije nego kodiranje bez testova kada ih jednom savladate. Test kod je sam posebi vrlo trivijalan i ne zadaje muke onome ko ga piše. U ovo ćete se uveriti jedino kada probate :)
+8. Čini mi se da je Fowler rekao: "Nesavršeni testovi, koje se često pokrećum su mnogo bolji nego savršeni testovi koji nikada ni nisu napisani". Ja sam ovo protumačio kao dozvolu da pišem testove gde mislim da će biti najkorisniji čak i kada je ostatak koda nije pokriven testom.
+9. Dobri unit testovi mogu da pomognu da se definiše i dokumentuje šta bi nešto tačno trebalo da radi.
+10. Unit testovi pomažu da se kod ponovo iskoristi.  Prilagodite test i kod u vaš novi projekat. "Štelujte" kod dok vam ne prođu svi testovi
