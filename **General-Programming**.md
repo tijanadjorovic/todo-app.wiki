@@ -1,4 +1,3 @@
-## General Programming
 1. Opisati standardnu arhitekturu racunara.
 
 2. Navesti tipove memorija koje su u upotrebi pri radu racunara.
